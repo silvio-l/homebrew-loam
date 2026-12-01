@@ -10,21 +10,21 @@
 class Loam < Formula
   desc "Codebase intelligence & anti-AI-slop for Dart & Flutter"
   homepage "https://getloam.dev"
-  version "0.1.16"
+  version "0.1.18"
   license "MIT"
 
   # Apple Silicon only — Intel Macs install via `dart pub global activate loam`.
   on_macos do
     on_arm do
-      url "https://github.com/silvio-l/loam/releases/download/v0.1.16/loam-macos-arm64.tar.gz"
-      sha256 "db7d5d7fc1a1193bd6be71c13473cc7f78e00804d671c5e09dcc16b1369fd1ac"
+      url "https://github.com/silvio-l/loam/releases/download/v0.1.18/loam-macos-arm64.tar.gz"
+      sha256 "5ee993142800ba2172d08a126963a3b0764a774b6759db682b30dd0612b6abb5"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/silvio-l/loam/releases/download/v0.1.16/loam-linux-x86_64.tar.gz"
-      sha256 "d68c340449bb1704b6c6993c6ee6ad80c3623b042ff983d67cc0a7ea4f6f4bf0"
+      url "https://github.com/silvio-l/loam/releases/download/v0.1.18/loam-linux-x86_64.tar.gz"
+      sha256 "d22f1df84826d36708b19051a62f18cd7e0f11e11e6d56c4f8f211c09616e9a2"
     end
   end
 
